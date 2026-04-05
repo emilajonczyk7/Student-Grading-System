@@ -1,0 +1,10 @@
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\bin\Debug\uczniowie_oceny.exe.config
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\bin\Debug\uczniowie_oceny.exe
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\bin\Debug\uczniowie_oceny.pdb
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.csproj.AssemblyReference.cache
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.Form1.resources
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.Properties.Resources.resources
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.csproj.GenerateResource.cache
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.csproj.CoreCompileInputs.cache
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.exe
+C:\Users\min_s\source\repos\uczniowie_oceny\uczniowie_oceny\obj\Debug\uczniowie_oceny.pdb
